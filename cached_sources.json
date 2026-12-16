@@ -144,6 +144,16 @@
       },
       {
         "source": "Canada.ca -- Federal Consultations",
+        "title": "Consultation on the Bureau’s proposal to update the filing fees for merger reviews",
+        "department": "Innovation, Science and Economic Development Canada",
+        "summary": "The Competition Bureau is launching a public consultation to seek feedback on proposed changes to its merger filing fees and related service standards, as well as the elimination of its photocopying fee.",
+        "deadline": "January 15, 2027  (30 days remaining)",
+        "start_date": "December 03, 2026",
+        "status": "Open",
+        "url": "https://competition-bureau.canada.ca/en/how-we-foster-competition/consultations/consultation-bureaus-proposal-update-filing-fees-merger-reviews"
+      },
+      {
+        "source": "Canada.ca -- Federal Consultations",
         "title": "Consultation on the Revised Covered Bond Limit",
         "department": "Office of the Superintendent of Financial Institutions Canada",
         "summary": "The Office of the Superintendent of Financial Institutions (OSFI) is launching a 60-day public consultation on proposed revisions to the covered bond limit. The proposed revisions would introduce different covered bond limits for domestic systemically important banks and SMSBs, reflecting differences in their balance sheets and covered bond funding capacity.",
@@ -321,6 +331,16 @@
         "start_date": "November 27, 2026",
         "status": "Open",
         "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/pesticides-pest-management/public/consultations/proposed-maximum-residue-limit/2026/fosetyl-aluminum.html"
+      },
+      {
+        "source": "Canada.ca -- Federal Consultations",
+        "title": "Notification concerning public consultations for proposed amendments to registered biopesticide active ingredients, Notice of Intent NOI2026-01",
+        "department": "Health Canada",
+        "summary": "Health Canada invites the public to submit written comments on Notice of Intent NOI2026-01, Notification concerning public consultations for proposed amendments to registered biopesticide active ingredients.",
+        "deadline": "February 14, 2027  (60 days remaining)",
+        "start_date": "December 16, 2026",
+        "status": "Open",
+        "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/pesticides-pest-management/public/consultations/notice-intent/2026/notification-concerning-public-consultations-proposed-amendments-registered-biopesticide-active-ingredients.html"
       },
       {
         "source": "Canada.ca -- Federal Consultations",
@@ -666,6 +686,14 @@
     "ero": [
       {
         "source": "Environmental Registry of Ontario",
+        "title": "Athos Metals Corp. - Mineral exploration permit",
+        "department": "Government of Ontario",
+        "summary": "",
+        "deadline": "January 15, 2027 (30 days remaining)",
+        "url": "https://ero.ontario.ca/notice/026-1313"
+      },
+      {
+        "source": "Environmental Registry of Ontario",
         "title": "FRONTIER LITHIUM RESOURCES INC. - Permit to take water",
         "department": "Government of Ontario",
         "summary": "",
@@ -727,14 +755,6 @@
         "summary": "Regulation",
         "deadline": "January 23, 2027 (38 days remaining)",
         "url": "https://ero.ontario.ca/notice/026-1144"
-      },
-      {
-        "source": "Environmental Registry of Ontario",
-        "title": "Gazzola Paving Limited - Approval to register for a technical standard for air pollution (industry standard)",
-        "department": "Government of Ontario",
-        "summary": "",
-        "deadline": "January 28, 2027 (43 days remaining)",
-        "url": "https://ero.ontario.ca/notice/026-1237"
       }
     ],
     "crtc": [
